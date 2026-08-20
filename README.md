@@ -77,7 +77,7 @@ Follow these steps to set up the project locally on your machine.
 
 ### 2. Clone the Repository
 ```bash
-git clone https://github.com/<your-username>/ai-career-coach.git
+git clone https://github.com/bumit519/ai-career-coach.git
 cd ai-career-coach
 ```
 
